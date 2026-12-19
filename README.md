@@ -3,6 +3,8 @@
 </p>
 
 # Antigravity CLI - Termux Native
+[![Shell](https://img.shields.io/badge/Shell-Bash-4EAA25?logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
+[![Environment](https://img.shields.io/badge/Environment-Termux-000000?logo=android&logoColor=white)](https://termux.dev/)
 
 **For interacting with autonomous coding agents in Termux.**
 
